@@ -1,0 +1,6 @@
+{
+  "version": "3.3",
+  "build": 7,
+  "notes": "First tester build with automatic updates. Blocking, let-through rules, auto-reply STOP, forward to favorites and recent conversations, per-chat silence, and the fixed contact picker.",
+  "apk": "https://raw.githubusercontent.com/aleamaxx/innercircle-updates/main/InnerCircle-tester.apk?b=7"
+}
